@@ -1,0 +1,18 @@
+dimension,segment,account_months_at_risk,churned,monthly_churn_pct
+billing,monthly,19965,951.0,4.76
+billing,annual,6691,147.0,2.2
+channel,outbound,3937,176.0,4.47
+channel,paid_search,6786,290.0,4.27
+channel,organic,10421,420.0,4.03
+channel,referral,5512,212.0,3.85
+plan,Starter,13099,624.0,4.76
+plan,Growth,9622,367.0,3.81
+plan,Scale,3935,107.0,2.72
+seats,1 seat,3618,286.0,7.9
+seats,6-20 seats,8398,315.0,3.75
+seats,2-5 seats,11352,414.0,3.65
+seats,20+ seats,3288,83.0,2.52
+tenure,0-2 months,7992,577.0,7.22
+tenure,3-5 months,5706,238.0,4.17
+tenure,6-11 months,7562,193.0,2.55
+tenure,12+ months,5396,90.0,1.67
